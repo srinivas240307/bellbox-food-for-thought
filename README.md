@@ -8,6 +8,8 @@ A local Swiggy Food concept for college lunch breaks. Students pay independently
 
 Open index.html in a browser. No server, build, credentials or network required. Use Tab and Enter or tap the controls. Reset restarts the demo. Reloading discards progress.
 
+Choose **Watch walkthrough** for the local 90-second captioned MP4 and transcript. Close or press Escape to pause and return to the same order. Keep BellBox-Walkthrough.mp4 beside index.html. The video is a simulation and campus validation remains pending.
+
 1. Choose 12:40, rajma rice and the solo backup. Simulate paying ₹129 and choose four at cutoff. Confirm a ₹20 refund, then simulate arrival and collection.
 2. Try the later slot with the default refund. Choose three at cutoff. The balance should be zero and there should be no pickup.
 3. Repeat with the solo backup for individual delivery. Try a payment failure, rider delay, incorrect code, missing pack or missed pickup.

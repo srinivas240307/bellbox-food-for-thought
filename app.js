@@ -79,3 +79,18 @@ view.addEventListener('click',e=>{
 })
 document.getElementById('reset').onclick=reset
 reset()
+
+// Keep the order in place while the local walkthrough is open.
+const film=document.getElementById('film')
+const player=film.querySelector('video')
+const watch=document.getElementById('watch')
+watch.onclick=()=>{
+ film.showModal()
+ film.scrollTop=0
+ player.play().catch(()=>{ /* Native controls and the MP4 link remain available. */ })
+}
+document.getElementById('dismiss').onclick=()=>film.close()
+film.addEventListener('close',()=>{
+ player.pause()
+ watch.focus({preventScroll:true})
+})
